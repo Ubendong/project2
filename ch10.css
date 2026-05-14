@@ -1,0 +1,17 @@
+#main_title{
+    color:green;
+}
+#sub_title{
+    color:green;
+}
+.highlight{
+    color:red;
+    text-decoration:underline;
+}
+.wind{
+    color:blue;
+}
+.ol-type{
+    list-style-type: lower-roman;
+    color: purple;
+}
